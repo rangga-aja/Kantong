@@ -69,4 +69,4 @@ android/              proyek Capacitor Android + plugin NotificationCapture loka
 
 ## Lisensi
 
-MIT. Lihat [LICENSE](LICENSE).
+MIT.[LICENSE](LICENSE).
